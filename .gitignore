@@ -1,0 +1,26 @@
+# Build artifacts
+build/
+out/
+
+# IntelliJ — workspace e arquivos locais (manter misc.xml, modules.xml, .gitignore)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+*.iws
+*.iml.bak
+
+# Datasets grandes (baixar de https://networkrepository.com)
+datasets/
+
+# Artigo — copyright IEEE, não versionar
+*.pdf
+
+# Cópia de upload (artefato local, não é parte do projeto)
+uploads/
+
+# Claude Code (configuração e contexto local, não versionar)
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
