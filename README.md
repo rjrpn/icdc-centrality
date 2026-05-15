@@ -7,6 +7,9 @@
 
 > **Disciplina:** Resolução de Problemas com Grafos
 
+**Demo ao vivo:**
+[Visualização interativa](https://rjrpn.github.io/icdc-centrality/visualizacao.html) · [Slides da apresentação](https://rjrpn.github.io/icdc-centrality/slides/Apresentacao%20ICDC%20v2.html)
+
 ---
 
 ## Sobre o ICDC
